@@ -1,0 +1,251 @@
+.agent-dashboard {
+  min-height: calc(100vh - 64px);
+  padding: 2.5rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.agent-header {
+  margin-bottom: 2rem;
+}
+
+.agent-header h1 {
+  font-size: 2rem;
+  color: #f1f5f9;
+  margin-bottom: 0.5rem;
+}
+
+.agent-header p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* Search */
+.agent-search {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.agent-search input {
+  flex: 1;
+  padding: 0.85rem 1rem;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.agent-search input:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.agent-search button {
+  padding: 0.85rem 1.5rem;
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.agent-search button:hover {
+  background-color: #0ea5e9;
+}
+
+.agent-search button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Messages */
+.agent-error {
+  background-color: #7f1d1d;
+  color: #fca5a5;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.agent-success {
+  background-color: #14532d;
+  color: #86efac;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Shipment Summary */
+.shipment-summary {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.summary-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.tracking {
+  color: #38bdf8;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.current-status {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.summary-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.summary-item span {
+  color: #64748b;
+  font-size: 0.82rem;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.summary-item p {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+/* Update Form */
+.update-form-container {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.update-form-container h2 {
+  color: #f1f5f9;
+  font-size: 1.2rem;
+  margin-bottom: 1.25rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  color: #94a3b8;
+  font-size: 0.82rem;
+  margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f1f5f9;
+  font-size: 0.9rem;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.btn-update {
+  width: 100%;
+  padding: 0.85rem;
+  background-color: #a78bfa;
+  color: #0f172a;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.btn-update:hover {
+  background-color: #7c3aed;
+}
+
+.btn-update:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Timeline */
+.agent-timeline {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.agent-timeline h2 {
+  color: #f1f5f9;
+  font-size: 1.2rem;
+  margin-bottom: 1.25rem;
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.timeline-content {
+  flex: 1;
+}
+
+.timeline-status {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-location {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-remark {
+  color: #64748b;
+  font-size: 0.82rem;
+  font-style: italic;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-time {
+  color: #475569;
+  font-size: 0.8rem;
+}

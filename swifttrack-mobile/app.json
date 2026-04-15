@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "SwiftTrack",
+    "slug": "swifttrack-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      }
+    }
+  }
+}

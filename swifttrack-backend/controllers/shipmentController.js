@@ -112,3 +112,17 @@ exports.updateStatus = async (req, res) => {
     res.status(500).json({ message: 'Server error', error: error.message });
   }
 };
+
+// ─── GET AGENT'S ASSIGNED SHIPMENTS ─────────────────────────
+exports.getMyShipments = async (req, res) => {
+  try {
+    const shipments = await Shipment.find({ assignedAgent: req.user.userId })
+      .populate('currentHub', 'name city')
+      .sort({ createdAt: -1 });
+
+    res.status(200).json({ shipments });
+
+  } catch (error) {
+    res.status(500).json({ message: 'Server error', error: error.message });
+  }
+};
